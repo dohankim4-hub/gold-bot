@@ -5,7 +5,6 @@
  "last_price_bar": "2026-11-27T12:30:00-05:00",
  "last_weekly": "2026-11-28",
  "news_slots": [
-  "2026-11-19-19",
   "2026-11-20-12",
   "2026-11-20-19",
   "2026-11-21-12",
@@ -24,7 +23,8 @@
   "2026-11-27-19",
   "2026-11-28-12",
   "2026-11-28-19",
-  "2026-11-29-12"
+  "2026-11-29-12",
+  "2026-11-29-19"
  ],
  "next_id": 3,
  "owner_id": "5430409548",
@@ -140,7 +140,10 @@
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRWo4d2lhLWx6N1IzdThobkdRS3dpVlJmVEpKYmJYVER5cFJiVWJ0eUFkamNpRGVfM09TVW9XQWRldmlEY1NRYUdYNk1Jek9FajloX3VhcngtR2FNRV8zcGRpLWUxQ24xTmc5bURFLWNIU0wxeVdpOVdUMmY0UkVfWWk5WExIOTAwMlN4UklGZnBQYWU1NFR4MTRiVXgwUWFZaXc0?oc=5",
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wSm9XMnQ1WldBdXhkMFFYQTFLVWxvQ3diYlpSVjYwVDY4RExQSU9PYW9uR3psYTBXcktwN012ZmlWY1JuYVVqdDNzLTA5TGtGclBlVFZnbmdsOVdOTjRNSE5rTnNTR2NCTWdMdw?oc=5",
   "https://www.yna.co.kr/view/AKR20261127144100054",
-  "https://www.yna.co.kr/view/AKR20261127121800054"
+  "https://www.yna.co.kr/view/AKR20261127121800054",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tYWlmWVEtQVVFcGUzVHBCUGN5QzBPQmo4dEpYUWpEVVlabU04d2NkTFlnZ2NsbTg2cE1Ocm45WFpnWmY1TWdhTFF4LTJlZ2o0eEpvYV8xZ3Vyb2xPVU1ORDUxM2R0Y2hvTHFROTgyMDc?oc=5",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GbmEwbzFycDQyMHlMb05KQVpwSW5sM1E4NTBqSzVLbThyNTBWVWhMc0x6UkFDQVRDdktJZnI3Z2duRkdXMGV1OVAtcV9NeE51RW9IUjF6emxFUXBPMnpwWWdmYThJU1RhR2RV0gFvQVVfeXFMTWhCV0FPcGdGM21Rb0lSZ0JlOEFjWkN2R0pTaHIta09RQ3UzdTE3azFxZERoT0w3dnlDOW82c3o5UHIteHdLOVdSQV8wckhzWUlxLTQtTjkwTHVYd1o2dkFhMUxoWEs4WTRVdHdLNkVZ?oc=5",
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmQjFYN1lGbFBDWmtIVXV0Z2UyWHRzNnBlUms4WXBWREdZcHFyUzNUYnBobnd1NXplY21yVWJVVlhEZVlISUVjZE1Zb05LQzVaNEViUWFnUVRaNUY4dW5CUEVxS04?oc=5"
  ],
  "tg_offset": 922670813
 }
