@@ -2,10 +2,9 @@
  "alerted_events": {},
  "last_monday": "2026-11-30",
  "last_morning": "2026-11-28",
- "last_price_bar": "2026-11-29T20:00:00-05:00",
+ "last_price_bar": "2026-11-29T21:00:00-05:00",
  "last_weekly": "2026-11-28",
  "news_slots": [
-  "2026-11-20-12",
   "2026-11-20-19",
   "2026-11-21-12",
   "2026-11-21-19",
@@ -24,7 +23,8 @@
   "2026-11-28-12",
   "2026-11-28-19",
   "2026-11-29-12",
-  "2026-11-29-19"
+  "2026-11-29-19",
+  "2026-11-30-12"
  ],
  "next_id": 3,
  "owner_id": "5430409548",
@@ -147,7 +147,8 @@
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBWHIycW9Zb3p1VzdzTjZQck0xQnpfNndrYkNyNUZibjRQVjVObDhfVExicTRURC1XVk1XblVhZ0pjSC1KRHN5clB3NjFXbkxVWXFHYkpyaUJnMGlhSzQ1TXJNZTRQemNy?oc=5",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsb0VXakJLR3dYaWpoSVd6cC1rYTlBZTA3QU9XLWVhSnNOczdKdVZ2VUwwY2g1RXNtVUhXMWdrOS1UdWNhdS1jeGhkTkczYWdITWZ5QWxGOEdnMFdTQTNvLUo0VVBVZHJfVFZTRThJRlI?oc=5",
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wSm9XMnQ1WldBdXhkMFFYQTFLVWxvQ3diYlpSVjYwVDY4RExQSU9PYW9uR3psYTBXcktwN012ZmlWY1JuYVVqdDNzLTA5TGtGclBlVFZnbmdsOVdOTjRNSE5rTnNTR2NCTWdMdw?oc=5",
-  "https://www.yna.co.kr/view/AKR20261127144100054"
+  "https://www.yna.co.kr/view/AKR20261127144100054",
+  "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852"
  ],
  "tg_offset": 922670813
 }
