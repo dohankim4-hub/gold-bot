@@ -2,10 +2,9 @@
  "alerted_events": {},
  "last_monday": "2026-11-30",
  "last_morning": "2026-12-01",
- "last_price_bar": "2026-11-30T19:00:00-05:00",
+ "last_price_bar": "2026-11-30T21:00:00-05:00",
  "last_weekly": "2026-11-28",
  "news_slots": [
-  "2026-11-21-12",
   "2026-11-21-19",
   "2026-11-22-12",
   "2026-11-22-19",
@@ -24,7 +23,8 @@
   "2026-11-29-12",
   "2026-11-29-19",
   "2026-11-30-12",
-  "2026-11-30-19"
+  "2026-11-30-19",
+  "2026-12-01-12"
  ],
  "next_id": 3,
  "owner_id": "5430409548",
@@ -151,7 +151,10 @@
   "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rbnpuNnNKZmlSb0pMSHdqX2F3a0JlcWc5VzRYYzhHZC1IRXhpTFdUc2d0VFBLY0ZyQ3FSUENFcDZ3d0gzcjhMTVo1Vm9LUFRwUDZFU3JDMUV2VmY0bERURi1XZ1J0eTlMaWNZUVNJdVo?oc=5",
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54NE1kUExabU5NUy1venR5R0lvTDdjRWhTTzdtNHFDNDVMaWVWVmRmRm8ydlZ2UVBrSG9qR3h4OGtQRmszY18tT3E1RmJWbFdjS0Y3Z1BvS1VlN2tmRmN5YjYtTDI?oc=5",
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVN2d4Rk9yNUlhQ2lEdmJoLVh6dUZvczlUR0ZDcW5zdnp6czFuUHQ0OTlub1llOWZlOXU3UFdPWk1SUjBLRFk4dkx2eVpuVUdh?oc=5"
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVN2d4Rk9yNUlhQ2lEdmJoLVh6dUZvczlUR0ZDcW5zdnp6czFuUHQ0OTlub1llOWZlOXU3UFdPWk1SUjBLRFk4dkx2eVpuVUdh?oc=5",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdURway1QNWo0UTJkWnpqVTRzZUFfa3pJN3FnYUplXzlQVEpHR1BvWHAyeWNNX0Y3MVVFUUplTzNkQ1MtTmpEeGJZdzF0SzZ5MUhNSU1ISURCd2pMMmU5QVBFbm1NMWp0X0xaS9IBcEFVX3lxTE9vV2xJd0lTNTVPTUZMUUZEcGFyelV2dDZaUlNTMnQxMTBIQXktbXdwSzJqY3pGVDR4SnQzQTZYamcwWUxpS3FyLUo3VjhSTUprZXN1NnQ5N2FTMTkxZHQ4RC1qMWhmbkpZWUdPMEdIN3Q?oc=5",
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53dzdOVHBuRTQ1d3pRUm5pckVkbnlzLW5tNHRBSlJoM3lxZl9hdHhFV29jdXlqNU5ZcTFsbTNqN3RHZkxsSUNlWFh5TUlEdVVOejhYbg?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05X3l4WU5QN3pTNHN5OHF1TUczSDV0Mnlxa0FEOVk1My14aThlbzdZRnZiMDhzZThpb294cFBaczlrakk3a0UxQlBIc0daaW50NGVSdmNTUlRUdw?oc=5"
  ],
  "tg_offset": 922670813
 }
