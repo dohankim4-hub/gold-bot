@@ -2,10 +2,9 @@
  "alerted_events": {},
  "last_monday": "2026-11-30",
  "last_morning": "2026-12-02",
- "last_price_bar": "2026-12-02T03:00:00-05:00",
+ "last_price_bar": "2026-12-02T05:00:00-05:00",
  "last_weekly": "2026-11-28",
  "news_slots": [
-  "2026-11-22-19",
   "2026-11-23-12",
   "2026-11-23-19",
   "2026-11-24-12",
@@ -24,7 +23,8 @@
   "2026-11-30-19",
   "2026-12-01-12",
   "2026-12-01-19",
-  "2026-12-02-12"
+  "2026-12-02-12",
+  "2026-12-02-19"
  ],
  "next_id": 3,
  "owner_id": "5430409548",
@@ -55,9 +55,6 @@
   }
  ],
  "posted_news": [
-  "https://www.newsis.com/view/NISX20261117_0003871435",
-  "https://www.yna.co.kr/view/AKR20261117065600009",
-  "https://www.investing.com/news/commodities-news/gold-hovers-near-14month-low-as-fed-hike-bets-and-tech-selloff-weigh-5031431",
   "https://www.investing.com/news/commodities-news/gold-falls-below-3900-as-december-fed-hike-bets-build-warsh-in-focus-5028296",
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lQnRWenJZSzQ2U1FFQU5JMC1qVVVWZEpqaWpiaEo3Mk1NWnpHbUQ1bmliUklpaU82bHozQjMwQ2RjTXJUTzY5QlZ1b2otc3JaV0g2THJCVkhiNERKbnB2Z0VsNjk?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM21kaVM3cTVsdmFIVjhYZ002X1o0ZHNFVklxdkVCRVFRVENsY2FCMFVNRDV3c29OeWF3NUxsWVpBQ3BCQ0plU21RaTl5OHVZRUJHUU9sMWRWZDBJQ2k5MGtobGt0ZGYyWWF4M3hMRVRGVnlJYXdGR2toQVEwQ05SV1huT2R0VkpzMkliTmd0SWNlT1U?oc=5",
@@ -154,7 +151,10 @@
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CNjY1MC03NUVfTmswUThrR0xoQ3dOb1RuU2FGTDN2OS1DY1pnWkxJaFZ0MlBiNld3dVY5bU5RRVJYX0IycGZvTUZWS3VjeFVJZkJnU2RudTBBLU52OXFuTlA2ME5KYmt0X1JsdUtfdjRmcjQ?oc=5",
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvWVpMWkhRcklRUHpKYUdvUV9qeG9SODlUeFh4eFNONzI0VHJXRWhyYkMzRnZuOGZlekU1ZXEteWtyUk1iei1vT2FoMjlucW9sQ2cwVmVBSWRaaS1rdTZhV3M1Q2g3UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tY0tlVUVkdDRmUHgwdE1iRjVwd05CODJNQUx1cUREV01NTnVuSTBvaW1jLWI4cE9UdjZnTlJpUzB6SUxfMTlkRkp1Q2hlRk9YdWw0?oc=5",
-  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZjl4V0hnOGRQY3MzckdJVTIwSDJGSmNmR2VkVHlJeFR1NEoxdEdyNElBYkFKdnFaeXpvbjhhT3hKTzdrdGNSLUgxeC1yVF9ad3FNODF4WTg2QUUzbUxJOWIwY3FKbXNBY2RpU0tTbF9IQnMwNXZsZU5NMmUwSTByaE5FQi1UbFR3aGNhVmM5MWxBMTBQZk9fcHc5MTExVG8yWnFzZDkxcTc3WE1pdGkxSGhxSktvQnRYM2V0dEZsSGIxR09Jc0doQnhWenRyck5fc3pTNHFBa0pDajV3enROb1hTR0I0Sm81Rkt0SDdfNzJfSmc?oc=5"
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZjl4V0hnOGRQY3MzckdJVTIwSDJGSmNmR2VkVHlJeFR1NEoxdEdyNElBYkFKdnFaeXpvbjhhT3hKTzdrdGNSLUgxeC1yVF9ad3FNODF4WTg2QUUzbUxJOWIwY3FKbXNBY2RpU0tTbF9IQnMwNXZsZU5NMmUwSTByaE5FQi1UbFR3aGNhVmM5MWxBMTBQZk9fcHc5MTExVG8yWnFzZDkxcTc3WE1pdGkxSGhxSktvQnRYM2V0dEZsSGIxR09Jc0doQnhWenRyck5fc3pTNHFBa0pDajV3enROb1hTR0I0Sm81Rkt0SDdfNzJfSmc?oc=5",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkhTaHVBZVdYX2tyaEMtSmwxNHNjNDNISlV0U3ZPMXJMeG1BWDJ4TE1qWUJ6Rktub2k1MXdiSmNsUlI5ckN4ZVNNeGtIY3Ntc3l2VXpzU1htelYtOEtjWndYS2drZlRVQ1N2QXkwb09TeDFZRnBvZzVxWFdveUF6SlAtb3c0Y3JnT05teWdHRW9BWnlvUmV0Szg3SQ?oc=5",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5adTY3NXhwT19Yc0NqelpZSllpWWx4WnlRYjU1TFNoRUpFSWxyOEc2bTZxZkhUWDlyQmNMajBSUE1BQVNVWHZnZEZ1cFVhZ1JWS2JvSXlFTTJrM0ZHVjBsQkFTY2xkX0V1X2wtRA?oc=5",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yT3pFSmdvSVFuRzdPV0Jjak5EQ0k5cFlVQjBrclJGM1ktWjh1T1VkSzhQYmxuNDFCWnh1WURtVTNTMXFsUGdiUXFVc2c5c3BoS1o4?oc=5"
  ],
  "tg_offset": 922670813
 }
