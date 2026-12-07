@@ -1,12 +1,8 @@
 {
- "alerted_events": {
-  "Average Hourly Earnings m/m|2026-12-04T08:30:00-05:00": "2026-12-04T13:02:44.158022+00:00",
-  "Non-Farm Employment Change|2026-12-04T08:30:00-05:00": "2026-12-04T13:02:44.158022+00:00",
-  "Unemployment Rate|2026-12-04T08:30:00-05:00": "2026-12-04T13:02:44.158022+00:00"
- },
+ "alerted_events": {},
  "last_monday": "2026-12-07",
  "last_morning": "2026-12-05",
- "last_price_bar": "2026-12-07T06:00:00-05:00",
+ "last_price_bar": "2026-12-07T07:00:00-05:00",
  "last_weekly": "2026-12-05",
  "news_slots": [
   "2026-11-27-19",
